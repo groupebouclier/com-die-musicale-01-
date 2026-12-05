@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scène d'École — Comédie musicale par niveau et par classe</title>
+    <meta name="description" content="Portail de la comédie musicale de l'école : scénettes, paroles et chansons pour chaque classe du CP au CM2." />
+    <meta property="og:title" content="Scène d'École — Comédie musicale du CP au CM2" />
+    <meta property="og:description" content="Portail de la comédie musicale de l'école : scénettes, paroles et chansons pour chaque classe du CP au CM2." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('scene_decole_theme') === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F9F9FB] text-[#141418] antialiased transition-colors duration-200 selection:bg-[#BE123C]/15 selection:text-[#BE123C] dark:bg-[#0D0E12] dark:text-zinc-100 dark:selection:bg-[#FB7185]/25 dark:selection:text-[#FB7185]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

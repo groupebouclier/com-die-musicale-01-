@@ -1,0 +1,6 @@
+{
+  "name": "Scène d'École",
+  "description": "Portail de la comédie musicale de l'école : scénettes, paroles et chansons pour les 15 classes du CP au CM2 (3 classes par niveau).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
